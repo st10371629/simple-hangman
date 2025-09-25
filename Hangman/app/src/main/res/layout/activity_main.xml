@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sage_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Display word with underscores -->
+    <TextView
+        android:id="@+id/tvWord"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WORD"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/sage_text"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Input letter -->
+    <EditText
+        android:id="@+id/etLetter"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter word here"
+        android:maxLength="1"
+        android:inputType="text"
+        android:gravity="center"
+        android:textColor="@color/sage_text"
+        android:backgroundTint="@color/sage_accent"/>
+
+    <!-- Guess button -->
+    <Button
+        android:id="@+id/btnGuess"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Guess"
+        android:backgroundTint="@color/sage_accent"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Show attempts -->
+    <TextView
+        android:id="@+id/tvAttempts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Birds left to fly: 6"
+        android:layout_marginTop="24dp"
+        android:textSize="18sp"
+        android:textColor="@color/sage_text"/>
+
+    <!-- Show wrong guesses -->
+    <TextView
+        android:id="@+id/tvWrongGuesses"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wrong guesses:"
+        android:layout_marginTop="16dp"
+        android:textSize="16sp"
+        android:textColor="@color/sage_text"/>
+
+</LinearLayout>
